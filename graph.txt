@@ -1,0 +1,41 @@
+# Format:
+#   Line 1         : Number of vertices
+#   Next N lines   : index  location_name
+#   Remaining lines: from to where weights  (edges)
+
+12
+
+0  Central Warehouse
+1  Downtown
+2  Westside Mall
+3  North Park
+4  East Heights
+5  Southgate
+6  Riverside
+7  Tech District
+8  Old Town
+9  Harbor Bay
+10 Airport Zone
+11 University Area
+
+0 1 10
+0 2 15
+0 3 8
+0 6 12
+0 7 18
+1 4 12
+1 8 6
+2 5 20
+2 9 14
+3 4 5
+3 11 10
+4 5 7
+4 7 9
+5 10 25
+6 9 11
+6 11 8
+7 8 4
+7 10 20
+8 11 7
+9 10 16
+10 11 13
